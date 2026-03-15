@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Flight Booking Suite">
+
+<test name="Flight Test">
+
+<classes>
+
+<class name="Tests.FlightBookingTest"/>
+
+</classes>
+
+</test>
+
+</suite>

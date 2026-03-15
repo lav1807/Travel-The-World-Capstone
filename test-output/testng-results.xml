@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-16T02:51:22 IST" name="Flight Booking Suite" finished-at="2026-03-16T02:51:34 IST" duration-ms="12448">
+    <groups>
+    </groups>
+    <test started-at="2026-03-16T02:51:22 IST" name="Flight Test" finished-at="2026-03-16T02:51:34 IST" duration-ms="12448">
+      <class name="Tests.FlightBookingTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Tests.FlightBookingTest@564fabc8]" started-at="2026-03-16T02:51:22 IST" name="setup" finished-at="2026-03-16T02:51:28 IST" duration-ms="5899" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="bookFlightTest()[pri:0, instance:Tests.FlightBookingTest@564fabc8]" started-at="2026-03-16T02:51:28 IST" name="bookFlightTest" finished-at="2026-03-16T02:51:34 IST" duration-ms="6039" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookFlightTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Tests.FlightBookingTest@564fabc8]" started-at="2026-03-16T02:51:34 IST" name="tearDown" finished-at="2026-03-16T02:51:34 IST" duration-ms="403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Tests.FlightBookingTest -->
+    </test> <!-- Flight Test -->
+  </suite> <!-- Flight Booking Suite -->
+</testng-results>
